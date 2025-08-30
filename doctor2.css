@@ -1,0 +1,101 @@
+
+
+
+
+
+
+
+
+.doctor{ height: 500px;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+position: relative;
+
+background-image: url(https://i.pinimg.com/1200x/95/90/92/959092501393ceeeb9e92127bab6c65d.jpg);
+}
+
+.doctor h3{   padding-top: 0px;
+padding-left: 100px;
+font-size: 35px;
+}
+.doctor p{   padding-top: 80px;
+padding-left: 100px;
+color: #159EEC;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.text{ text-align: center;
+padding-top: 100px;
+height: 150px;
+
+}
+.text p { color: #159EEC;
+font-size: 20px;
+
+}
+
+.cup12 P {  font-size: 20PX;
+    padding-top: 10px;
+    padding-left: 30px;
+}
+
+.cup12 h3{ padding-top: 20px;
+padding-left: 10px;
+}
+
+
+.cup1 {  
+width: 120px;
+height: 100px;
+border-radius: 7px;
+background-color: aliceblue;
+border-radius: 10px;
+box-shadow: black  -1px -1px -1px 0px;
+
+}
+.cup1 P {  font-size: 20PX;
+    padding-top: 20px;
+    padding-left: 30px;
+}
+
+
+.cup12 {  background-color: #ec15cc;
+width: 120px;
+height: 100px;
+border-radius: 7px;
+
+}
+
+
+
+.cup{ display: flex;
+justify-content: space-around;
+height: 120px;
+
+}
+
+
+
+.bag1{ background-color: #159EEC;
+width: 170px;
+height: 160px;
+border-radius: 8px;
+
+}
+
+.bag1 p { padding-top: 10px;
+padding-left: 20px;
+}
+
+.bag1 h1{  padding-top: 10px;
+padding-left: 10px;
+}
+
+
+.bag{  display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    height: 200px;
+}

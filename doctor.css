@@ -1,0 +1,43 @@
+.our{ background-color: blue;
+height: 100px;
+color: white;
+text-align: center;
+}
+
+.section1  h1{   text-align: center;
+padding-top: 40px;
+}
+.section1{ display: flex;
+gap: 20px;
+margin-top: 90px;
+margin-left: 200px;
+height: 600px;
+}
+.haa{ text-align: center;
+padding-top: 40px;
+}
+
+.sawir img{ width: 300px;
+height: 400px;
+position: relative;
+border-radius: 7px;
+}
+.bg{ background-color: aqua;
+height: 180px;
+width: 300px;
+position: absolute;
+top: 0;
+margin-top: 650px;
+}
+.bg p { padding-top: 20px;
+padding-left: 60px;
+
+}
+.veiw{ background-color: blue;
+height: 40px;
+margin-top: 24px;
+padding-top: 10px;
+color: white;
+font-size: 17px;
+text-align: center;
+}

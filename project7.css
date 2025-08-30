@@ -1,0 +1,115 @@
+*{  margin: 0;
+padding: 0;
+}
+.header{ display: flex;
+justify-content: space-between;
+padding-left: 40px;
+padding-right: 40px;
+height: 50px;
+
+}
+
+.list{ display: flex ;   
+gap: 20px;
+padding-top: 10px;
+list-style: none;
+
+}
+
+
+.hero-section{ display: flex;
+justify-content: space-between;
+margin-left: 70px;
+margin-right: 50px;
+margin-top: 30px;
+}
+
+.hero-text{ padding-top: 40px;}
+
+.hero img{ width: 400px;
+height: 440px;
+border-radius: 20px;
+}
+
+
+ button{  margin-top: 30px;
+ width: 130px;
+ height: 50px;
+ background-color: blue;
+ border: none;
+ color: white;
+ font-size: 15px;
+ font-weight: bold;
+ border-radius: 15px;
+}
+
+.service  { height: 800px;}
+
+
+.service-textt{ 
+    text-align: center;
+margin-top: 50px;
+}
+.service-textt p{ width: 700px;
+padding-left: 350px;
+}
+
+.service-box{ 
+
+    width: 350px;
+    height: 350px;
+    background-color: aqua;
+    border-radius: 10px;
+    margin-left: 50px;
+    color: white;
+}
+
+.service-box  { font-size: 30px;
+margin-top: 20px;
+padding-left: 20px;
+
+}
+.service-box i { font-size: 30px;
+margin-top: 20px;
+padding-left: 20px;
+
+}
+.service-box h1{  
+     padding-top: 20px;
+padding-left: 20px;
+color: s;
+}
+.service-box p{ padding-top: 20px; 
+padding-left: 20px;
+font-size: 20px;
+}
+
+.service1{display: flex;}
+
+
+.footer{  background-color: rgb(16, 126, 126);
+height: 250ppx;
+}
+
+.footer1{ display: flex;
+justify-content: space-around;
+padding-top: 30px;
+color: white;
+}
+
+.footer2 p{   width: 300px;
+padding-top: 20px;
+}
+
+
+.compony ul{ list-style: none;
+padding-top: 10px;
+}
+
+.region ul{ list-style: none;
+padding-top: 10px;
+}
+
+.help  ul{ list-style: none;
+padding-top: 10px;
+}
